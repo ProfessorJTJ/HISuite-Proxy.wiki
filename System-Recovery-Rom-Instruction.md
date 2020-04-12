@@ -3,3 +3,5 @@
 - Add your phone model below `<REGION name="Default">`
 #
 - Example of modified file: https://www.codepile.net/pile/rmVdy6zO
+# NOTE
+For system recovery you need Base firm + CUST firm + Pre-loaded apps' firm.
