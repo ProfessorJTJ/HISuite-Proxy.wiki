@@ -14,5 +14,5 @@ Replace the new patched file with the old _**"httpcomponent.dll"**_.
 - **Step three**<br>
 Open HISuite, go to settings.<br>
 Choose proxy as custom proxy.<br>
-Address: **127.0.0.1**
+Address: **127.0.0.1**<br>
 Port: **7777**
