@@ -1,0 +1,13 @@
+# Prerequisites
+- Go to folder _**"BootDrive:// Users/Your System username/App data/Local/HiSuite/userdata/UpdateDogDev"**_
+- Open the file "HiSuiteConfig.xml"
+- Add your phone model below `<REGION name="Default">`
+#
+- Example of modified file: https://www.codepile.net/pile/rmVdy6zO
+# NOTE
+For system recovery you need Base firm + CUST firm + Pre-loaded apps' firm.<br>
+[Tell me more](https://github.com/ProfessorJTJ/HISuite-Proxy/wiki/FullOTA)
+
+#
+**BootDrive:** The drive you installed your windows in.
+#
