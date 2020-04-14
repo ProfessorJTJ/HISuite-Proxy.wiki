@@ -3,11 +3,10 @@
 - Open the file "HiSuiteConfig.xml"
 - Add your phone model below `<REGION name="Default">`
 #
-- Example of modified file: https://www.codepile.net/pile/rmVdy6zO
+- Example of a modified file: https://www.codepile.net/pile/rmVdy6zO
 # NOTE
-For system recovery you need Base firm + CUST firm + Pre-loaded apps' firm.<br>
+For system recovery you need Base firm + CUST firm + Pre-loaded applications' firm.<br>
 [Tell me more](https://github.com/ProfessorJTJ/HISuite-Proxy/wiki/FullOTA)
-
 #
 **BootDrive:** The drive you installed your windows in.
 #
