@@ -1,7 +1,7 @@
 # Prerequisites
 - Go to folder _**"BootDrive://Users/Your System username/App data/Local/HiSuite/userdata/UpdateDogDev"**_
 - Open the file "HiSuiteConfig.xml"
-- Add your phone model below `<REGION name="Default">`
+- Add your phone model below `<REGION name="Default">` and `<REGION name="China">`
 #
 - Example of a modified file: https://www.codepile.net/pile/rmVdy6zO
 #
