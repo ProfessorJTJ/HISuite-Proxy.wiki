@@ -5,7 +5,7 @@ https://github.com/ProfessorJTJ/HISuite-Proxy/releases/latest
 <a href="https://consumer.huawei.com/en/support/hisuite/">Download and Install HISuite</a>
 
 - **Step two**<br>
-Open HISuite Application.<br>
+Open HISuite Proxy Application.<br>
 Click on "HTTP Component" button.<br>
 Choose _**"httpcomponent.dll"**_ file, which exists in HiSuite's folder.<br>
 Choose a new folder to save the patched file inside it.<br>
