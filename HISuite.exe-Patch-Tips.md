@@ -1,3 +1,4 @@
 - DO NOT REPLACE MAIN HISUITE.EXE FILE
 - Instead, make a new file like: **"HISuite 2.exe"** and when you're willing to install a firm which is not approved, open that HISuite instead of the main one. 
 - BE SURE YOU FORCIBLY close main HISuite from task manager, so the other one would open.
+- if you use approved firm on patched hisuite it will say "Failed to Install".
