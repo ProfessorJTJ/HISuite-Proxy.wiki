@@ -8,5 +8,5 @@ Installing a ROM that's not intended for your region might void your phone's Saf
 [Setup Guide](https://github.com/ProfessorJTJ/HISuite-Proxy/wiki/Application-Setup)<br>
 [FullOTA?](https://github.com/ProfessorJTJ/HISuite-Proxy/wiki/FullOTA)<br>
 [System Recovery - Soft Bricked phones](https://github.com/ProfessorJTJ/HISuite-Proxy/wiki/System-Recovery-Rom-Instruction-(-Soft-Bricked-))<br>
-[Where to find Firmwares?](https://pro-teammt.ru/en/online-firmware-database/)
+[Where to find Firmwares?](http://firmfinder.ml/)
 #
