@@ -15,5 +15,5 @@ Adjust HISuite Proxy with correct firm url, firm name and firm ID.<br>
 Connect your phone<br>
 Hit "Update" in HISuite
 
-**NOTE**: If you're doing a major update like from EMUI 10 to EMUI 11 you will need Base, Cust and Preload packages.
-**NOTE 2**: If you want to include Cust/Preload package DO NOT forget to tick "CUST PGK" / "Preload PKG" under "Packages"
+**NOTE**: If you're doing a major update like from EMUI 10 to EMUI 11 you will need Base, Cust and Preload packages.<br>
+**NOTE 2**: If you want to include Cust/Preload package DO NOT forget to tick "CUST PGK" / "Preload PKG" under "Packages".
