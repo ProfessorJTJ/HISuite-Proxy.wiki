@@ -41,7 +41,7 @@
 <p align="center"><img src="https://uupload.ir/files/y6on_6.jpeg"></p><br>
 
 # NOTE
-- You only need CUST & Preload packages if you're switching major OS, like EMUI 10 to EMUI 11<br>
+- You only need CUST & Preload packages if you're switching major OS, like EMUI 10 to EMUI 10.1 or EMUI 10.1 to EMUI 11<br>
 <hr>
 
 **Step 4 - Find your desired rom version**:<br>
