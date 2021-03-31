@@ -54,7 +54,7 @@
 
 - Copy RomID
 - Copy Target Version
-- Right on "Files List" and copy link<br>
+- Right click on "Files List" and copy link<br>
 <hr>
 
 <p align="center"><img src="https://uupload.ir/files/ch5e_7.jpg"></p><br>
