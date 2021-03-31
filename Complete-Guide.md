@@ -1,7 +1,7 @@
 <hr>
 
 **Step 1**:<br>
-- Download [HISuite Proxy](https://github.com/ProfessorJTJ/HISuite-Proxy/releases)
+- Download [HISuite Proxy](https://github.com/ProfessorJTJ/HISuite-Proxy/releases){:target="_blank" rel="noopener"}
 <hr>
 
 **Step 2**:<br>
