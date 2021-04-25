@@ -5,7 +5,7 @@
 <hr>
 
 **Step 2**:<br>
-- Download [HiSuite_10.0.1.100_OVE.zip](https://github.com/ProfessorJTJ/HISuite-Proxy/releases/download/1.8.8/HiSuite_10.0.1.100_OVE.zip)
+- Download [Hisuite_10.1.0.550_OVE](https://github.com/ProfessorJTJ/HISuite-Proxy/releases/download/2.3.5/Hisuite_10.1.0.550_OVE.zip)
 - Install HISuite
 - Open HISuite Proxy
 - Click on "SETUP"
