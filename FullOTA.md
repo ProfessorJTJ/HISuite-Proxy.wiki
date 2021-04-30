@@ -18,4 +18,4 @@ Base Firm: [BLA-LGRP2-OVS 10.0.0.139](http://update.dbankcdn.com/TDS/data/files/
 CUST Firm: [BLA-L29C-CUST 10.0.0.2(C635)](http://update.dbankcdn.com/TDS/data/files/p3/s15/G5398/g1755/v341265/f1/full/changelog_cust_hw_jp.xml)<br>
 Pre-loaded firm: [BLA-L29C-PRELOAD 10.0.0.3(C635R1)](http://update.dbankcdn.com/TDS/data/files/p3/s15/G5398/g1755/v341267/f1/full/changelog_preload_hw_jp_R1.xml)
 #
-[Where can I find firmwares?](https://pro-teammt.ru/en/online-firmware-database/)
+[Where can I find firmwares?](https://www.firmfinder.ml)
