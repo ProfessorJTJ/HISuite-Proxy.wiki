@@ -20,7 +20,7 @@
 <hr>
 
 **Step 3 - Find your phone model**:<br>
-- Open "Dialer" app and dial -> " *#*#1357946#*#* "<br>
+- Open "Dialer" app and dial -> " \*#\*#2846579#\*#\* "<br>
 <hr>
 <p align="center"><img src="https://uupload.ir/files/h7vn_3.jpeg"></p><br>
 <hr>
