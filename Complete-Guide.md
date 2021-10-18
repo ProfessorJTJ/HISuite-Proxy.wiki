@@ -1,3 +1,8 @@
+```diff
+- ALERT : Downgrading from Latest EMUI 11 disables your phone's Fast Charging, Fastboot, USB Connection and TestPoint.
+- The only way to fix it is updating through OTA, E-Recovery or Dload by memory card to latest EMUI 11. 
+```
+
 <hr>
 
 **Step 1**:<br>
