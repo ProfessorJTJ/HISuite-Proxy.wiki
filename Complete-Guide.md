@@ -50,7 +50,7 @@
 <hr>
 
 **Step 4 - Find your desired rom version**:<br>
-- Go to [Firm Finder](http://firmfinder.ml/) website
+- Go to [Firm Finder](https://professorjtj.github.io/) website
 - Search your phone model, CXXX code
 - Enter "Target Version" the rom version you want, for example I want EMUI 10 ( 10.0.0 ) for my BLA-L29 ->
 <hr>
