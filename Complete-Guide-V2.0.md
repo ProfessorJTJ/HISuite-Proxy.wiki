@@ -85,7 +85,8 @@
 
 <hr>
 
-**Step 5 - Click on "View Rom" and then "Add Rom" **<br>
+**Step 5 - Click on "View Rom" and then "Add Rom"**<br>
+
 <hr>
 <p align="center"><img src="https://user-images.githubusercontent.com/49002275/163469910-007bbeea-4dac-4408-9a79-1ae51c648308.jpg"></p><br>
 
