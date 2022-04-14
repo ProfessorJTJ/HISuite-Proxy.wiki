@@ -81,14 +81,15 @@
 - Search your phone model, CXXX code or vendor name
 - Enter "Target Version" the rom version you want, for example I want EMUI 12 ( 102.0.0 ) for my BLA->
 <hr>
-<p align="center"><img src="https://user-images.githubusercontent.com/49002275/163469625-00d6cad7-cf9b-42a2-9522-8bad29417232.jpg"></p><br>
+<p align="center"><img src="https://user-images.githubusercontent.com/49002275/163471502-5004aaf9-fed3-4255-b6b6-9ed6938a9562.jpg"></p><br>
+
 
 <hr>
 
 **Step 5 - Click on "View Rom" and then "Add Rom"**<br>
 
 <hr>
-<p align="center"><img src="https://user-images.githubusercontent.com/49002275/163469910-007bbeea-4dac-4408-9a79-1ae51c648308.jpg"></p><br>
+<p align="center"><img src="https://user-images.githubusercontent.com/49002275/163471675-fd764c96-368d-493e-b06d-8531581b2d93.jpg"></p><br>
 
 <hr>
 
